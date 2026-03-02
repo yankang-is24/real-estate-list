@@ -41,3 +41,5 @@ build/
 ### Frontend ###
 frontend/node_modules/
 frontend/build/
+
+.idea
