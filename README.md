@@ -31,6 +31,3 @@ Frontend runs on:
 
 The frontend uses a proxy to call backend API routes.
 
-## Candidate Exercise
-
-See `ASSIGNMENT.md` for candidate-facing instructions.
